@@ -1,5 +1,6 @@
 Welcome to the oz wiki!
 
-Please feel free to contribute examples here:
+* [[Usage Examples]]
 
-[[Usage Examples]]
+
+Please feel free to contribute to this wiki!
